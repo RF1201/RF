@@ -1122,3 +1122,15 @@ html {
 .scroll-item img {
     transition: opacity 0.4s ease;
 }
+
+@media (min-width: 1101px) {
+
+    .art-info[data-art="contemplating-bubblegum"] {
+        width: 250px;
+    }
+
+    .art-info[data-art="contemplating-bubblegum"] h2 {
+        width: 450px;
+    }
+
+}
